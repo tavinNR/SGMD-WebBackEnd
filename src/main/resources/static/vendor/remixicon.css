@@ -1,0 +1,20 @@
+@font-face{font-family:remixicon;src:url(remixicon.woff2) format('woff2');font-display:block}
+[class^="ri-"]{font-family:remixicon;font-style:normal}
+.ri-add-line:before { content: "\ea13"; }
+.ri-alarm-warning-line:before { content: "\ea1d"; }
+.ri-archive-stack-line:before { content: "\f428"; }
+.ri-arrow-right-line:before { content: "\ea6c"; }
+.ri-bar-chart-box-line:before { content: "\ea98"; }
+.ri-box-3-line:before { content: "\f2f5"; }
+.ri-calendar-event-line:before { content: "\eb25"; }
+.ri-download-2-line:before { content: "\ec54"; }
+.ri-file-list-3-line:before { content: "\ecef"; }
+.ri-home-5-line:before { content: "\ee1f"; }
+.ri-information-line:before { content: "\ee59"; }
+.ri-logout-box-r-line:before { content: "\eeda"; }
+.ri-menu-2-line:before { content: "\ef32"; }
+.ri-notification-3-line:before { content: "\ef94"; }
+.ri-stack-line:before { content: "\f181"; }
+.ri-truck-line:before { content: "\f231"; }
+.ri-user-3-line:before { content: "\f256"; }
+.ri-arrow-right-up-line:before { content: "\ea70"; }

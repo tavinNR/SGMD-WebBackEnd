@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>Login | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="login">
+      <aside class="login-aside">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <div class="intro">
+          <h2>Gestão de materiais</h2>
+          <p>Consulte o catálogo e acompanhe as solicitações do campus.</p>
+        </div>
+        <a class="public-about" href="sobre.html"
+          >Sobre nós <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </aside>
+      <main class="login-body">
+        <section class="login-form">
+          <h1>Entrar</h1>
+          <p class="subtitle">Acesse o Sistema de Gestão de Materiais.</p>
+          
+          <form class="stack" id="login-form" aria-label="Login">
+            <label>E-mail<input type="email" name="email" autocomplete="username" required placeholder="nome@campus.edu.br"></label>
+            <label>Senha<input type="password" name="password" autocomplete="current-password" required placeholder="Sua senha"></label>
+            <div id="login-error" class="notice error" hidden></div>
+            <a href="recuperar.html">Esqueci a senha</a>
+            <button class="btn" type="submit">Entrar</button>
+          </form>
+          <div class="demo-box">
+            <strong>Acessos de demonstração</strong>
+            <ul>
+              <li>admin@sgmd.edu.br · admin123</li>
+              <li>gestor@sgmd.edu.br · gestor123</li>
+              <li>almoxarife@sgmd.edu.br · almoxarife123</li>
+              <li>professor@sgmd.edu.br · professor123</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>Dashboard | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="layout">
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <aside class="sidebar" id="menu">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <nav aria-label="Menu principal">
+          <a href="inicio.html" class="active" aria-current="page"
+            ><i class="ri-home-5-line" aria-hidden="true"></i> Início</a
+          ><a href="usuario.html"
+            ><i class="ri-user-3-line" aria-hidden="true"></i> Usuário</a
+          ><a href="catalogo.html"
+            ><i class="ri-archive-stack-line" aria-hidden="true"></i>
+            Catálogo</a
+          ><a href="estoque.html"
+            ><i class="ri-stack-line" aria-hidden="true"></i> Estoque</a
+          ><a href="solicitacao.html"
+            ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Solicitação</a
+          ><a href="relatorios.html"
+            ><i class="ri-bar-chart-box-line" aria-hidden="true"></i>
+            Relatórios</a
+          ><a href="sobre.html"
+            ><i class="ri-information-line" aria-hidden="true"></i> Sobre nós</a
+          >
+        </nav>
+        <a class="signout" href="index.html"
+          ><i class="ri-logout-box-r-line" aria-hidden="true"></i> Sair</a
+        >
+      </aside>
+      <div class="shell">
+        <header class="topbar">
+          <label class="icon-btn" for="nav-toggle" aria-controls="menu"
+            ><i class="ri-menu-2-line" aria-hidden="true"></i
+            ><span class="sr-only">Alternar menu</span></label
+          >
+          <span>Dashboard</span
+          ><a class="avatar" href="usuario.html" aria-label="Meu perfil">LA</a>
+        </header>
+        <label class="overlay" for="nav-toggle" aria-hidden="true"></label>
+        
+<main id="conteudo">
+  <div class="heading">
+    <div>
+      <h1>Dashboard</h1>
+      <p class="subtitle">Visão geral dos materiais e das solicitações.</p>
+    </div>
+  </div>
+  <div class="tiles">
+    <a class="tile" href="catalogo.html">
+      <div class="row-between"><span class="tile-mark"><i class="ri-archive-stack-line" aria-hidden="true"></i></span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></div>
+      <div><h2>Catálogo</h2><span class="muted" id="tile-catalogo">Carregando...</span></div>
+    </a>
+    <a class="tile" href="estoque.html">
+      <div class="row-between"><span class="tile-mark"><i class="ri-stack-line" aria-hidden="true"></i></span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></div>
+      <div><h2>Estoque</h2><span class="muted" id="tile-estoque">Carregando...</span></div>
+    </a>
+    <a class="tile" href="solicitacao.html">
+      <div class="row-between"><span class="tile-mark"><i class="ri-file-list-3-line" aria-hidden="true"></i></span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></div>
+      <div><h2>Solicitação</h2><span class="muted" id="tile-solicitacao">Carregando...</span></div>
+    </a>
+    <a class="tile" href="relatorios.html">
+      <div class="row-between"><span class="tile-mark"><i class="ri-bar-chart-box-line" aria-hidden="true"></i></span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></div>
+      <div><h2>Relatórios</h2><span class="muted" id="tile-relatorios">Carregando...</span></div>
+    </a>
+  </div>
+  <div class="columns dashboard-columns">
+    <div class="stack">
+      <section class="panel">
+        <h2><i class="ri-notification-3-line" aria-hidden="true"></i> Avisos de estoque</h2>
+        <div id="alertas"><div class="empty">Carregando...</div></div>
+      </section>
+      <section class="panel">
+        <h2><i class="ri-truck-line" aria-hidden="true"></i> Solicitações recentes</h2>
+        <div id="proximas"><div class="empty">Carregando...</div></div>
+        <a class="btn text" href="acompanhar.html">Acompanhar solicitações</a>
+      </section>
+    </div>
+    <div class="stack">
+      <section class="panel">
+        <h2><i class="ri-calendar-event-line" aria-hidden="true"></i> Calendário</h2>
+        <strong id="calendario-mes">Carregando...</strong>
+        <div class="calendar" id="calendario"></div>
+      </section>
+      <section class="panel">
+        <h2><i class="ri-arrow-left-right-line" aria-hidden="true"></i> Movimentações recentes</h2>
+        <div id="movimentacoes-recentes"><div class="empty">Carregando...</div></div>
+      </section>
+    </div>
+  </div>
+</main>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+# Configuração de exemplo do SGMD
+# Copie os valores necessários para variáveis de ambiente ou para application-local.yml.
+# Nunca versione senhas reais.
+
+server:
+  port: 8080
+
+spring:
+  datasource:
+    # Ajuste host, porta e nome do banco conforme o seu MySQL.
+    url: jdbc:mysql://localhost:3306/sgmd?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Cuiaba&characterEncoding=utf8&createDatabaseIfNotExist=true
+    username: root
+    password: ""
+
+  jpa:
+    hibernate:
+      # Para produção, troque para validate e aplique database/schema.sql.
+      ddl-auto: update
+    open-in-view: false
+
+  jackson:
+    time-zone: America/Cuiaba
+
+sgmd:
+  # Carrega usuários, materiais e solicitações de demonstração apenas quando o banco está vazio.
+  carga-inicial: true

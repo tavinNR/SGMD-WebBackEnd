@@ -1,0 +1,35 @@
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 60m
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: sgmd
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/sgmd?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Cuiaba&characterEncoding=utf8&createDatabaseIfNotExist=true}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: America/Cuiaba
+  jackson:
+    time-zone: America/Cuiaba
+    default-property-inclusion: non_null
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+
+sgmd:
+  carga-inicial: ${SGMD_CARGA_INICIAL:true}

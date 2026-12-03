@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>Editar dados | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="layout">
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <aside class="sidebar" id="menu">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <nav aria-label="Menu principal">
+          <a href="inicio.html"
+            ><i class="ri-home-5-line" aria-hidden="true"></i> Início</a
+          ><a href="usuario.html" class="active" aria-current="page"
+            ><i class="ri-user-3-line" aria-hidden="true"></i> Usuário</a
+          ><a href="catalogo.html"
+            ><i class="ri-archive-stack-line" aria-hidden="true"></i>
+            Catálogo</a
+          ><a href="estoque.html"
+            ><i class="ri-stack-line" aria-hidden="true"></i> Estoque</a
+          ><a href="solicitacao.html"
+            ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Solicitação</a
+          ><a href="relatorios.html"
+            ><i class="ri-bar-chart-box-line" aria-hidden="true"></i>
+            Relatórios</a
+          ><a href="sobre.html"
+            ><i class="ri-information-line" aria-hidden="true"></i> Sobre nós</a
+          >
+        </nav>
+        <a class="signout" href="index.html"
+          ><i class="ri-logout-box-r-line" aria-hidden="true"></i> Sair</a
+        >
+      </aside>
+      <div class="shell">
+        <header class="topbar">
+          <label class="icon-btn" for="nav-toggle" aria-controls="menu"
+            ><i class="ri-menu-2-line" aria-hidden="true"></i
+            ><span class="sr-only">Alternar menu</span></label
+          >
+          <span>Editar dados</span
+          ><a class="avatar" href="usuario.html" aria-label="Meu perfil">LA</a>
+        </header>
+        <label class="overlay" for="nav-toggle" aria-hidden="true"></label>
+        
+<main id="conteudo">
+  <div class="heading"><div><h1>Editar dados</h1><p class="subtitle">Atualize seus dados de contato e identificação.</p></div></div>
+  <form class="panel stack" id="perfil-form" method="post">
+    <p class="muted">E-mail de acesso: <strong id="editar-email"></strong> (não editável)</p>
+    <div class="profile-grid">
+      <label>Nome<input name="nome" type="text" required maxlength="120"></label>
+      <label>Matrícula<input name="matricula" type="text" maxlength="30"></label>
+      <label>CPF<input name="cpf" type="text" maxlength="14" placeholder="Somente números ou com pontos"></label>
+      <label>Cargo<input name="cargo" type="text" maxlength="80"></label>
+    </div>
+    <div class="actions">
+      <button class="btn primary" type="submit">Salvar</button>
+      <a class="btn secondary" href="usuario.html">Cancelar</a>
+    </div>
+  </form>
+</main>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

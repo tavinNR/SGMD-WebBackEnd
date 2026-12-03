@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>Catálogo | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="layout">
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <aside class="sidebar" id="menu">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <nav aria-label="Menu principal">
+          <a href="inicio.html"
+            ><i class="ri-home-5-line" aria-hidden="true"></i> Início</a
+          ><a href="usuario.html"
+            ><i class="ri-user-3-line" aria-hidden="true"></i> Usuário</a
+          ><a href="catalogo.html" class="active" aria-current="page"
+            ><i class="ri-archive-stack-line" aria-hidden="true"></i>
+            Catálogo</a
+          ><a href="estoque.html"
+            ><i class="ri-stack-line" aria-hidden="true"></i> Estoque</a
+          ><a href="solicitacao.html"
+            ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Solicitação</a
+          ><a href="relatorios.html"
+            ><i class="ri-bar-chart-box-line" aria-hidden="true"></i>
+            Relatórios</a
+          ><a href="sobre.html"
+            ><i class="ri-information-line" aria-hidden="true"></i> Sobre nós</a
+          >
+        </nav>
+        <a class="signout" href="index.html"
+          ><i class="ri-logout-box-r-line" aria-hidden="true"></i> Sair</a
+        >
+      </aside>
+      <div class="shell">
+        <header class="topbar">
+          <label class="icon-btn" for="nav-toggle" aria-controls="menu"
+            ><i class="ri-menu-2-line" aria-hidden="true"></i
+            ><span class="sr-only">Alternar menu</span></label
+          >
+          <span>Catálogo</span
+          ><a class="avatar" href="usuario.html" aria-label="Meu perfil">LA</a>
+        </header>
+        <label class="overlay" for="nav-toggle" aria-hidden="true"></label>
+        
+<main id="conteudo">
+  <div class="heading">
+    <div>
+      <h1>Catálogo</h1>
+      <p class="subtitle">Consulte os materiais cadastrados e mantenha o catálogo atualizado.</p>
+    </div>
+    <button class="btn hidden" id="novo-material" type="button"><i class="ri-add-line" aria-hidden="true"></i> Novo material</button>
+  </div>
+  <div class="stack">
+    <form class="panel filters" id="filtros-catalogo" onsubmit="return false">
+      <label>Buscar material<input id="filtro-q" type="search" placeholder="Buscar por nome ou código"></label>
+      <label>Categoria<select id="filtro-categoria"></select></label>
+      <label>Situação<select id="filtro-situacao">
+        <option value="">Todas as situações</option>
+        <option value="OK">Em estoque</option>
+        <option value="ABAIXO">Abaixo do mínimo</option>
+        <option value="FALTA">Em falta</option>
+      </select></label>
+    </form>
+    <section class="panel stack hidden form-panel" id="material-form-panel">
+      <h2 id="material-form-titulo">Novo material</h2>
+      <form class="stack" id="material-form">
+        <input type="hidden" id="material-id">
+        <div class="filters">
+          <label>Código<input name="codigo" required maxlength="30" placeholder="Ex.: 008"></label>
+          <label>Nome<input name="nome" required maxlength="120" placeholder="Nome do material"></label>
+          <label>Categoria<select name="categoriaId" required></select></label>
+          <label>Unidade de medida<input name="unidadeMedida" required maxlength="30" placeholder="Ex.: Unidade, Resma"></label>
+          <label>Estoque mínimo<input name="estoqueMinimo" type="number" min="0" required value="0"></label>
+          <label>Local de armazenamento<input name="localArmazenamento" maxlength="120" placeholder="Ex.: Prateleira A1"></label>
+        </div>
+        <label>Descrição<textarea name="descricao" maxlength="500" placeholder="Detalhes opcionais do material"></textarea></label>
+        <div class="form-actions">
+          <button class="btn secondary" type="button" id="cancelar-material">Cancelar</button>
+          <button class="btn" type="submit">Salvar material</button>
+        </div>
+      </form>
+    </section>
+    <section class="panel">
+      <h2>Materiais cadastrados</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Código</th><th scope="col">Item</th><th scope="col">Categoria</th><th scope="col">Saldo</th><th scope="col">Situação</th><th scope="col">Ações</th></tr></thead>
+          <tbody id="materiais-corpo"><tr><td colspan="6"><div class="empty">Carregando...</div></td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

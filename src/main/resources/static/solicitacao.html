@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>SGMD / Solicitação | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="layout">
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <aside class="sidebar" id="menu">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <nav aria-label="Menu principal">
+          <a href="inicio.html"
+            ><i class="ri-home-5-line" aria-hidden="true"></i> Início</a
+          ><a href="usuario.html"
+            ><i class="ri-user-3-line" aria-hidden="true"></i> Usuário</a
+          ><a href="catalogo.html"
+            ><i class="ri-archive-stack-line" aria-hidden="true"></i>
+            Catálogo</a
+          ><a href="estoque.html"
+            ><i class="ri-stack-line" aria-hidden="true"></i> Estoque</a
+          ><a href="solicitacao.html" class="active" aria-current="page"
+            ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Solicitação</a
+          ><a href="relatorios.html"
+            ><i class="ri-bar-chart-box-line" aria-hidden="true"></i>
+            Relatórios</a
+          ><a href="sobre.html"
+            ><i class="ri-information-line" aria-hidden="true"></i> Sobre nós</a
+          >
+        </nav>
+        <a class="signout" href="index.html"
+          ><i class="ri-logout-box-r-line" aria-hidden="true"></i> Sair</a
+        >
+      </aside>
+      <div class="shell">
+        <header class="topbar">
+          <label class="icon-btn" for="nav-toggle" aria-controls="menu"
+            ><i class="ri-menu-2-line" aria-hidden="true"></i
+            ><span class="sr-only">Alternar menu</span></label
+          >
+          <span>SGMD / Solicitação</span
+          ><a class="avatar" href="usuario.html" aria-label="Meu perfil">LA</a>
+        </header>
+        <label class="overlay" for="nav-toggle" aria-hidden="true"></label>
+        
+<main id="conteudo">
+  <div class="heading">
+    <div>
+      <h1>Nova solicitação</h1>
+      <p class="subtitle">Informe a turma, a finalidade e adicione os materiais ao pedido.</p>
+    </div>
+    <a class="btn secondary" href="acompanhar.html">Acompanhar solicitações</a>
+  </div>
+  <form class="columns request-form" id="solicitacao-form" method="post">
+    <section class="panel stack request-builder">
+      <h2>Montar pedido</h2>
+      <div class="fields">
+        <label>Turma de destino<input name="turmaDestino" required maxlength="80" placeholder="Ex.: 3º Ano A"></label>
+        <label>Finalidade da solicitação<input name="finalidade" required maxlength="255" placeholder="Ex.: atividade avaliativa"></label>
+      </div>
+      <div class="material-fields">
+        <label>Material<select id="material-select" name="materialId"></select></label>
+        <label>Qtd.<input id="quantidade" type="number" value="1" min="1"></label>
+      </div>
+      <div>
+        <button class="btn secondary" type="button" id="adicionar-item"><i class="ri-add-line" aria-hidden="true"></i> Adicionar item</button>
+      </div>
+      <p class="muted small-text">O saldo é validado no momento do pedido, aprovação e entrega. Materiais sem saldo não podem ser solicitados.</p>
+    </section>
+    <section class="panel stack">
+      <h2>Revisar e enviar</h2>
+      <div>
+        <strong>Materiais do pedido</strong>
+        <div id="itens-solicitacao"><div class="empty">Nenhum item adicionado ao pedido.</div></div>
+      </div>
+      <div class="muted" id="resumo-itens">0 materiais · 0 unidades</div>
+      <label>Observação (opcional)<textarea name="observacao" maxlength="500" placeholder="Ex.: materiais para a próxima aula."></textarea></label>
+      <div><button class="btn primary" type="submit">Enviar solicitação</button></div>
+    </section>
+  </form>
+</main>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>SGMD / Solicitação | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="layout">
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <aside class="sidebar" id="menu">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <nav aria-label="Menu principal">
+          <a href="inicio.html"
+            ><i class="ri-home-5-line" aria-hidden="true"></i> Início</a
+          ><a href="usuario.html"
+            ><i class="ri-user-3-line" aria-hidden="true"></i> Usuário</a
+          ><a href="catalogo.html"
+            ><i class="ri-archive-stack-line" aria-hidden="true"></i>
+            Catálogo</a
+          ><a href="estoque.html"
+            ><i class="ri-stack-line" aria-hidden="true"></i> Estoque</a
+          ><a href="solicitacao.html" class="active" aria-current="page"
+            ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Solicitação</a
+          ><a href="relatorios.html"
+            ><i class="ri-bar-chart-box-line" aria-hidden="true"></i>
+            Relatórios</a
+          ><a href="sobre.html"
+            ><i class="ri-information-line" aria-hidden="true"></i> Sobre nós</a
+          >
+        </nav>
+        <a class="signout" href="index.html"
+          ><i class="ri-logout-box-r-line" aria-hidden="true"></i> Sair</a
+        >
+      </aside>
+      <div class="shell">
+        <header class="topbar">
+          <label class="icon-btn" for="nav-toggle" aria-controls="menu"
+            ><i class="ri-menu-2-line" aria-hidden="true"></i
+            ><span class="sr-only">Alternar menu</span></label
+          >
+          <span>SGMD / Solicitação</span
+          ><a class="avatar" href="usuario.html" aria-label="Meu perfil">LA</a>
+        </header>
+        <label class="overlay" for="nav-toggle" aria-hidden="true"></label>
+        
+<main id="conteudo">
+  <div class="heading">
+    <div>
+      <h1>Acompanhar solicitações</h1>
+      <p class="subtitle">Consulte o andamento, aprove, rejeite e registre as entregas.</p>
+    </div>
+    <a class="btn secondary" href="solicitacao.html">Nova solicitação</a>
+  </div>
+  <div class="stack">
+    <form class="panel filters" id="filtros-acompanhar" onsubmit="return false">
+      <label>Buscar solicitação<input id="filtro-busca" type="search" placeholder="Buscar por protocolo, turma ou material"></label>
+      <label>Status<select id="filtro-status">
+        <option value="">Todos os status</option>
+        <option value="PENDENTE">Aguardando análise</option>
+        <option value="APROVADA">Aprovada</option>
+        <option value="REJEITADA">Rejeitada</option>
+        <option value="ENTREGUE">Entregue</option>
+      </select></label>
+    </form>
+    <div class="columns tracking">
+      <section class="panel">
+        <h2>Solicitações</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Protocolo</th><th scope="col">Enviado em</th><th scope="col">Status</th><th scope="col">Turma</th><th scope="col">Detalhes</th></tr></thead>
+            <tbody id="solicitacoes-corpo"><tr><td colspan="5"><div class="empty">Carregando...</div></td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <div class="details" id="detalhe">
+        <section class="panel"><div class="empty">Selecione uma solicitação.</div></section>
+      </div>
+    </div>
+  </div>
+</main>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

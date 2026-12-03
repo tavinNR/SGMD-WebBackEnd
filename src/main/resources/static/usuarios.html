@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142d26" />
+    <title>Usuários | SGMD</title>
+    <link rel="stylesheet" href="vendor/remixicon.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="layout">
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <aside class="sidebar" id="menu">
+        <div class="brand">
+          <span class="brand-mark"
+            ><i class="ri-box-3-line" aria-hidden="true"></i></span
+          ><span>SGMD</span>
+        </div>
+        <nav aria-label="Menu principal">
+          <a href="inicio.html"
+            ><i class="ri-home-5-line" aria-hidden="true"></i> Início</a
+          ><a href="usuario.html" class="active" aria-current="page"
+            ><i class="ri-user-3-line" aria-hidden="true"></i> Usuário</a
+          ><a href="catalogo.html"
+            ><i class="ri-archive-stack-line" aria-hidden="true"></i>
+            Catálogo</a
+          ><a href="estoque.html"
+            ><i class="ri-stack-line" aria-hidden="true"></i> Estoque</a
+          ><a href="solicitacao.html"
+            ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Solicitação</a
+          ><a href="relatorios.html"
+            ><i class="ri-bar-chart-box-line" aria-hidden="true"></i>
+            Relatórios</a
+          ><a href="sobre.html"
+            ><i class="ri-information-line" aria-hidden="true"></i> Sobre nós</a
+          >
+        </nav>
+        <a class="signout" href="index.html"
+          ><i class="ri-logout-box-r-line" aria-hidden="true"></i> Sair</a
+        >
+      </aside>
+      <div class="shell">
+        <header class="topbar">
+          <label class="icon-btn" for="nav-toggle" aria-controls="menu"
+            ><i class="ri-menu-2-line" aria-hidden="true"></i
+            ><span class="sr-only">Alternar menu</span></label
+          >
+          <span>Usuário</span
+          ><a class="avatar" href="usuario.html" aria-label="Meu perfil">LA</a>
+        </header>
+        <label class="overlay" for="nav-toggle" aria-hidden="true"></label>
+        
+
+<main id="conteudo">
+  <div class="heading">
+    <div><h1>Usuários</h1><p class="subtitle">Gerencie os perfis de acesso do sistema.</p></div>
+  </div>
+  <div class="columns">
+    <section class="panel">
+      <h2><i class="ri-group-line" aria-hidden="true"></i> Usuários cadastrados</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Usuário</th><th scope="col">Perfil</th><th scope="col">Matrícula</th><th scope="col">CPF</th><th scope="col">Status</th><th scope="col">Ação</th></tr></thead>
+          <tbody id="usuarios-corpo"><tr><td colspan="6"><div class="empty">Carregando...</div></td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel stack">
+      <h2><i class="ri-user-add-line" aria-hidden="true"></i> Novo usuário</h2>
+      <form class="stack" id="usuario-form">
+        <label>Nome<input name="nome" required maxlength="120"></label>
+        <label>E-mail<input name="email" type="email" required maxlength="160"></label>
+        <label>Senha provisória<input name="senha" type="password" required minlength="6" maxlength="72"></label>
+        <div class="fields">
+          <label>CPF<input name="cpf" maxlength="14"></label>
+          <label>Matrícula<input name="matricula" maxlength="30"></label>
+        </div>
+        <label>Cargo<input name="cargo" maxlength="80"></label>
+        <label>Perfil<select name="perfil" required>
+          <option value="REQUISITANTE">Requisitante</option>
+          <option value="ALMOXARIFE">Almoxarife</option>
+          <option value="GESTOR">Gestor</option>
+          <option value="ADMIN">Administrador</option>
+        </select></label>
+        <div><button class="btn" type="submit">Cadastrar usuário</button></div>
+      </form>
+    </section>
+  </div>
+</main>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
